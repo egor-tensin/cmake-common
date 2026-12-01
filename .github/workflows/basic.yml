@@ -21,7 +21,6 @@ jobs:
           - ubuntu-26.04
           - windows-2022
           - windows-2025
-          - macos-14
           - macos-15
           - macos-26
         include:
@@ -67,6 +66,7 @@ jobs:
           - '3.12'
           - '3.13'
           - '3.14'
+          - '3.15'
         include:
           - os: ubuntu-latest
           - boost-version: 1.82.0
